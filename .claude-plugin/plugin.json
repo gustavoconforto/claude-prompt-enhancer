@@ -1,0 +1,9 @@
+{
+  "name": "prompt-enhancer",
+  "version": "0.1.0",
+  "description": "Rewrites a vague draft into a specific prompt with a Haiku subagent, then sends it on a button press",
+  "author": { "name": "Gustavo Conforto" },
+  "repository": "https://github.com/gustavoconforto/claude-prompt-enhancer",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}

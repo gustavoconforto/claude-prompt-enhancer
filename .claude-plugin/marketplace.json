@@ -1,0 +1,11 @@
+{
+  "name": "claude-prompt-enhancer",
+  "owner": { "name": "Gustavo Conforto" },
+  "plugins": [
+    {
+      "name": "prompt-enhancer",
+      "source": "./",
+      "description": "Rewrites a vague draft into a specific prompt with a Haiku subagent, then sends it on a button press"
+    }
+  ]
+}
